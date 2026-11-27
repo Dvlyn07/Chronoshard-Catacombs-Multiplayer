@@ -95,3 +95,4 @@ Anyone with the link can post scores, so treat the board as friendly rather than
 
 Browsers block some features when a page is opened as a file, so serve the folder instead. With Python installed,
 open a terminal in the folder and run `python3 -m http.server 8000`, then visit http://localhost:8000.
+
